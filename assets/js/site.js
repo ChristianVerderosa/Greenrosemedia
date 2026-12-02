@@ -33,7 +33,10 @@
       e.preventDefault();
       var id = a.getAttribute('data-yt'), list = a.getAttribute('data-list');
       var f = document.createElement('iframe');
-      f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0' + (list ? '&list=' + list : '');
+      // With a playlist, play it from its current first video so YouTube reordering is picked up automatically
+      f.src = list
+        ? 'https://www.youtube-nocookie.com/embed/videoseries?list=' + list + '&autoplay=1&rel=0'
+        : 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0';
       f.title = a.getAttribute('aria-label') || 'YouTube video';
       f.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen';
       f.allowFullscreen = true;
