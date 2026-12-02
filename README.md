@@ -38,7 +38,7 @@ Any static host works. Free options: **Netlify**, **Cloudflare Pages**, **GitHub
 
 - **Text:** open the `.html` file and edit the words between the tags.
 - **Header / footer:** these are repeated in each of the 5 pages, so change all 5 (search-and-replace across files in VS Code works well).
-- **Phone numbers / email:** search all files for `732-606-0678`, `732-779-1145` or `info@greenrosemedia.tv`. Update both the visible text and the `tel:` / `mailto:` links.
+- **Phone numbers / email:** search all files for `732-606-0678` or `info@greenrosemedia.tv`. Update both the visible text and the `tel:` / `mailto:` links.
 - **Add a portfolio playlist:** in `portfolio.html`, copy one `<article class="video-card">` block. Change the `id`, title, video ID (`data-yt` and the thumbnail URL), and playlist ID (`data-list`).
 - **Add a gallery photo:**
   1. Make two WebP copies of the photo: one 600px wide (`name-600.webp`) and one 1600px wide (`name-1600.webp`). Free tool: https://squoosh.app.
