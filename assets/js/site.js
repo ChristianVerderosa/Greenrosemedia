@@ -101,34 +101,4 @@
     });
     dlg.addEventListener('close', function () { img.removeAttribute('src'); });
   }
-
-  // Contact form (Formspree) — submits in place; falls back to a normal POST without JS
-  var form = $('#contact-form');
-  if (form) {
-    var status = $('.form-status', form), btn = $('button[type="submit"]', form);
-    form.addEventListener('submit', function (e) {
-      if (form.action.indexOf('YOUR_FORM_ID') !== -1) {
-        e.preventDefault();
-        status.className = 'form-status err';
-        status.textContent = 'The form is not connected yet. Please call or email us in the meantime.';
-        return;
-      }
-      e.preventDefault();
-      btn.disabled = true;
-      status.className = 'form-status';
-      status.textContent = 'Sending…';
-      fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
-        .then(function (r) {
-          if (!r.ok) throw new Error();
-          form.reset();
-          status.className = 'form-status ok';
-          status.textContent = 'Thanks! Your message was sent. We will get back to you soon.';
-        })
-        .catch(function () {
-          status.className = 'form-status err';
-          status.textContent = 'Sorry, something went wrong. Please call 732-606-0678 or email info@greenrosemedia.tv.';
-        })
-        .then(function () { btn.disabled = false; });
-    });
-  }
 })();

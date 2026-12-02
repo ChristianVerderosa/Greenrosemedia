@@ -9,26 +9,18 @@ index.html          Home
 talent.html         Talent
 portfolio.html      Portfolio (YouTube playlists)
 on-location.html    On Location photo gallery
-contact-us.html     Contact page + form
+contact-us.html     Contact page (email + phone)
 home.html           Redirects old /home.html links to the home page
 404.html            "Page not found" page
 robots.txt, sitemap.xml
 assets/css/site.css All styles (colors are set at the top in :root)
-assets/js/site.js   Mobile menu, photo viewer, click-to-play videos, contact form
+assets/js/site.js   Mobile menu, photo viewer, click-to-play videos
 assets/fonts/       Self-hosted fonts (Barlow Condensed + Inter)
 assets/img/         Optimized WebP images
 assets/img/gallery/ Gallery photos: NAME-600.webp (thumbnail) + NAME-1600.webp (full size)
 ```
 
 The page URLs match the old site, so existing links and Google results keep working.
-
-## Before going live: connect the contact form (5 minutes)
-
-1. Create a free account at https://formspree.io and add a new form that sends to `info@greenrosemedia.tv`.
-2. Copy the form ID (it looks like `xayzabcd`).
-3. In `contact-us.html`, replace `YOUR_FORM_ID` in `action="https://formspree.io/f/YOUR_FORM_ID"` with that ID.
-
-Until then, the form shows a "call or email us instead" notice rather than losing messages.
 
 ## Hosting
 
